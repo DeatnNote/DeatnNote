@@ -7,8 +7,8 @@ Building production-grade ML systems with a focus on explainability, causal reas
 
 ## 🧠 About Me
 
-- 🎓 M.S. Data Science — specializing in NLP/LLMs, Graph Neural Networks, MLOps, and Causal Inference
-- 🔍 3+ years building end-to-end ML pipelines from research to deployment
+- 🎓 M.S. Data Science — specializing in NLP/LLMs, Graph Neural Networks, MLOps, Causal Inference, and Classical Statistical Inference
+- 🔍 3+ years building end-to-end ML pipelines from research to deployment, with a growing focus on experimentation design and metrics ownership
 - 🌍 Open to ML Engineer, Applied Scientist, and Data Scientist roles in the **US and Europe**
 - ⚖️ Experienced with **EU AI Act**, GDPR, EEOC, and BSA/AML compliance framing for high-risk AI systems
 
@@ -18,12 +18,25 @@ Building production-grade ML systems with a focus on explainability, causal reas
 
 | Project | Stack | What it does |
 |---|---|---|
-| [🔗 Fraud Detection GNN](https://github.com/DeatnNote/network-graph) | PyTorch Geometric · GraphSAGE · MLflow · SHAP | Graph-based fraud ring detection pipeline; <50ms inference SLA; BSA/AML & CFPB compliant |
-| [🧠 Conversational AI with Memory](https://github.com/DeatnNote/memory-chatbot) | GPT-4o · ChromaDB · FastAPI · Streamlit | 4-layer episodic + semantic memory system; 80%+ cross-session recall; 75% re-explanation reduction |
-| [🏠 House Price MLOps](https://github.com/DeatnNote/house-price-mlops) | XGBoost · Optuna · MLflow · Evidently · Docker · GitHub Actions | Full MLOps pipeline: feature engineering → training → CI/CD → drift monitoring; R²=0.934 |
-| [⚖️ Bias Audit Tool](https://github.com/DeatnNote/bias-audit-tool) | DistilBERT · Fairlearn · AIF360 · SHAP · Streamlit | Counterfactual bias auditing for hiring NLP models; EU AI Act Art.9/10 + EEOC compliant |
-| [📊 Causal Inference Simulator](https://github.com/DeatnNote/causality-simulator) | DoWhy · React · Gradient Boosting | Interactive what-if simulator; DAG-based causal estimation across HR, Marketing, and Healthcare domains |
-| [📈 Real-Time Financial Dashboard](https://github.com/DeatnNote/financial-dashboard) | React · Recharts · Isolation Forest | Live trading dashboard: RSI/MACD/Bollinger Bands + statistical anomaly detection; Binance/Alpaca ready |
+| [🔗 Fraud Detection GNN](https://github.com/DeathnNote/network-graph) | PyTorch Geometric · GraphSAGE · MLflow · SHAP | Graph-based fraud ring detection pipeline; <50ms inference SLA; BSA/AML & CFPB compliant |
+| [🧠 Conversational AI with Memory](https://github.com/DeathnNote/memory-chatbot) | GPT-4o · ChromaDB · FastAPI · Streamlit | 4-layer episodic + semantic memory system; 80%+ cross-session recall; 75% re-explanation reduction |
+| [🏠 House Price MLOps](https://github.com/DeathnNote/house-price-mlops) | XGBoost · Optuna · MLflow · Evidently · Docker · GitHub Actions | Full MLOps pipeline: feature engineering → training → CI/CD → drift monitoring; R²=0.934 |
+| [⚖️ Bias Audit Tool](https://github.com/DeathnNote/bias-audit-tool) | DistilBERT · Fairlearn · AIF360 · SHAP · Streamlit | Counterfactual bias auditing for hiring NLP models; EU AI Act Art.9/10 + EEOC compliant |
+| [📊 Causal Inference Simulator](https://github.com/DeathnNote/causality-simulator) | DoWhy · React · Gradient Boosting | Interactive what-if simulator; DAG-based causal estimation across HR, Marketing, and Healthcare domains |
+| [📈 Real-Time Financial Dashboard](https://github.com/DeathnNote/financial-dashboard) | React · Recharts · Isolation Forest | Live trading dashboard: RSI/MACD/Bollinger Bands + statistical anomaly detection; Binance/Alpaca ready |
+
+---
+
+## 📊 Data Science — Experimentation, Metrics & Inference
+
+A deliberate push into classical DS skills to round out the ML Engineering work above. Every project ships with ground-truth-validated tests — synthetic data with a known answer, checked against it — and a one-page stakeholder memo generated from a live run.
+
+| Project | Stack | What it does |
+|---|---|---|
+| [🧪 Experiment Bench](https://github.com/DeathnNote/experiment-bench) | FastAPI · React · statsmodels · SciPy | A/B testing platform: power analysis, SRM checks, CUPED, Bayesian testing; own simulation shows daily peeking inflates false positives 4x |
+| [📐 Metric Bench](https://github.com/DeathnNote/metric-bench) | FastAPI · React · statsmodels | North Star metric framework: log-space STL decomposition, anomaly detection, Holt-Winters forecasting backtested at 12% MAPE |
+| [📉 Regression Lab](https://github.com/DeathnNote/regression-lab) | FastAPI · React · statsmodels · scikit-learn | Classical inference: logistic regression for churn + log-log OLS for price elasticity, with VIF, calibration, and residual diagnostics |
+| [🔻 Funnel Lab](https://github.com/DeathnNote/funnel-lab) | FastAPI · React · SciPy | Cohort retention & funnel drop-off diagnosis: two-proportion z-tests by segment, time-trend detection on conversion rates |
 
 ---
 
@@ -34,6 +47,8 @@ Building production-grade ML systems with a focus on explainability, causal reas
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat)
+![statsmodels](https://img.shields.io/badge/statsmodels-3776AB?style=flat)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat)
 
@@ -56,7 +71,8 @@ Building production-grade ML systems with a focus on explainability, causal reas
 
 ## 📌 What I'm focused on
 
-- 🔬 Causal ML and experimentation design (DoWhy, DML, DiD)
+- 🔬 Causal ML and experimentation design (DoWhy, DML, DiD, A/B testing, CUPED)
+- 📐 Classical statistical inference: regression diagnostics, metrics frameworks, funnel/cohort analysis
 - 🕸️ Graph Neural Networks for fraud and risk detection
 - 🤖 Production LLM systems: RAG pipelines, evaluation frameworks, memory architectures
 - 📦 MLOps: experiment tracking, drift monitoring, CI/CD for ML
@@ -65,9 +81,9 @@ Building production-grade ML systems with a focus on explainability, causal reas
 
 ## 📫 Let's connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amogh-bavkar-565869195/)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/Amoghds)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](amoghbavkar9@gmail.com)
 
 ---
 
